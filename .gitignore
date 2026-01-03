@@ -1,0 +1,31 @@
+# 1. Python defaults
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+
+# 2. Colab & Jupyter checkpoints
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+Untitled*.ipynb
+
+# 3. Data files (Exclude large datasets)
+# Ignore all .ts files
+*.ts
+
+# Ignore everything in 'data' folder...
+data/*
+# ...but keep the README.md to maintain folder structure (README.md contains instructions for downloading datasets)
+!data/README.md
+
+# 4. OS system files
+.DS_Store
+Thumbs.db
+
+# 5. Model weights (Large files)
+*.h5
+*.keras
+*.pt
